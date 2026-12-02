@@ -1,0 +1,156 @@
+# ==========================================
+# INTELIGENCIA ARTIFICIAL Y ASISTENTES
+# ==========================================
+
+# ChatGPT / OpenAI
+chatgpt.com
+chat.openai.com
+openai.com
+cdn.oaistatic.com
+api.openai.com
+sora.com
+
+# Claude / Anthropic
+claude.ai
+anthropic.com
+api.anthropic.com
+
+# Google Gemini / AI
+gemini.google.com
+aistudio.google.com
+bard.google.com
+notebooklm.google.com
+
+# Microsoft Copilot
+copilot.microsoft.com
+bing.com/chat
+
+# DeepSeek
+deepseek.com
+chat.deepseek.com
+api.deepseek.com
+
+# xAI / Grok
+grok.com
+x.ai
+
+# Mistral AI
+mistral.ai
+chat.mistral.ai
+
+# Qwen (Alibaba)
+qwen.ai
+chat.qwen.ai
+chat.qwenlm.ai
+
+# Perplexity (corregido y ampliado)
+perplexity.ai
+perplex.ai
+
+# Otros asistentes, agregadores y plataformas IA
+poe.com
+huggingface.co
+character.ai
+meta.ai
+you.com
+phind.com
+jasper.ai
+writesonic.com
+copy.ai
+quillbot.com
+gamma.app
+monica.im
+blackbox.ai
+
+# Generación de Imagen, Audio y Video IA
+midjourney.com
+leonardo.ai
+stability.ai
+dreamstudio.ai
+runwayml.com
+elevenlabs.io
+suno.com
+udio.com
+pika.art
+luma.ai
+civitai.com
+
+
+# ==========================================
+# APLICACIONES DE CHAT Y MENSAJERÍA
+# ==========================================
+
+# WhatsApp
+whatsapp.com
+web.whatsapp.com
+whatsapp.net
+wa.me
+
+# Telegram
+telegram.org
+web.telegram.org
+t.me
+
+# Discord
+discord.com
+discordapp.com
+discord.gg
+
+# Messenger / Instagram Direct
+messenger.com
+m.me
+
+# Slack y Teams
+slack.com
+app.slack.com
+teams.microsoft.com
+teams.live.com
+
+# Otras plataformas de chat
+signal.org
+viber.com
+line.me
+wechat.com
+skype.com
+web.skype.com
+element.io
+matrix.org
+
+
+# ==========================================
+# SERVICIOS DE CORREO ELECTRÓNICO (WEBMAIL)
+# ==========================================
+
+# Google (Gmail)
+mail.google.com
+gmail.com
+
+# Microsoft (Outlook / Hotmail)
+outlook.live.com
+outlook.office.com
+outlook.office365.com
+hotmail.com
+live.com
+
+# Yahoo Mail
+mail.yahoo.com
+
+# Apple iCloud Mail
+icloud.com/mail
+
+# Proveedores enfocados en privacidad / alternativos
+proton.me
+mail.proton.me
+protonmail.com
+tuta.com
+tutanota.com
+zoho.com/mail
+mail.zoho.com
+gmx.com
+gmx.es
+yandex.com/mail
+mail.yandex.com
+aol.com
+mail.aol.com
+fastmail.com
+roundcube.net
