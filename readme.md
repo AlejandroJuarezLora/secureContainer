@@ -6,7 +6,6 @@ Entorno contenedorizado basado en **Ubuntu 22.04** diseñado para aulas, laborat
 
 * **Acceso 100% vía Navegador (noVNC + TigerVNC):** Los estudiantes acceden a una sesión de escritorio **XFCE** completa sin instalar clientes adicionales en sus equipos.
 
-* **Resolución Dinámica Real:** Integración de `tigervnc-standalone-server` con soporte `RANDR` (`?resize=remote`) para adaptar automáticamente la resolución del escritorio al tamaño de la ventana del navegador.
 
 * **Control y Seguridad de Examen:**
 
