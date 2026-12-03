@@ -25,6 +25,8 @@ cat << 'EOF' > /home/appuser/.vnc/xstartup
 unset SESSION_MANAGER
 unset DBUS_SESSION_BUS_ADDRESS
 xrdb $HOME/.Xresources
+mv /home/appuser/funciones.asm /home/appuser/Compartida/funciones.asm
+mv /home/appuser/ejemplo.asm /home/appuser/Compartida/ejemplo.asm
 (sleep 3) &
 startxfce4 
 EOF

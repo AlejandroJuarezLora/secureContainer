@@ -36,7 +36,8 @@ RUN useradd -m -s /bin/bash appuser
 RUN mkdir -p /home/appuser/Compartida && chown -R appuser:appuser /home/appuser/Compartida
 
 # 5. Copiar scripts de configuración e inicio
-COPY funciones.asm /home/appuser/Compartida/funciones.asm
+COPY funciones.asm /home/appuser/funciones.asm
+COPY ejemplo.asm /home/appuser/ejemplo.asm
 COPY block_domains.txt /etc/blocked_domains.txt
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
